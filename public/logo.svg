@@ -1,0 +1,8 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="8" width="40" height="44" rx="8" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
+  <path d="M22 18L32 30L22 42" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 30H28" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="18" cy="22" r="2" fill="#22c55e"/>
+  <circle cx="26" cy="22" r="2" fill="#22c55e"/>
+  <text x="52" y="38" font-family="Poppins, sans-serif" font-size="28" font-weight="700" fill="#0c4a6e">VoltSense</text>
+</svg>
